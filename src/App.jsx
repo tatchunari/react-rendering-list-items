@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="App">
       <section className="movie-list-section">
-        <h1>Movie List</h1>
+        <h1>Movie List Section</h1>
         <div className="movie-grid">
           {movies.map((movie, index) => (
             <div key={index} className="movie-card">
